@@ -1,0 +1,4466 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Actividad Georeferenciación: &#8212; Actividad Georeferenciación</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'notebook_2';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="#">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Actividad Georeferenciación</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1 current active">
+                <a class="reference internal" href="#">
+                    Actividad Georeferenciación:
+                </a>
+            </li>
+        </ul>
+        
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2Fnotebook_2.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Download this page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="_sources/notebook_2.ipynb" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Download source file"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.ipynb</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Print to PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Actividad Georeferenciación:</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#importar-librerias-datos-y-shapefiles"><strong>1. Importar Librerias, Datos y Shapefiles:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#funciones"><strong>1.1. Funciones:</strong></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#observacion-de-los-datos"><strong>2. Observación de los Datos:</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-faltantes"><strong>3. Valores Faltantes:</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mapas"><strong>4. Mapas:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-pm10"><strong>4.1. Variable PM10:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#que-es-el-pm10"><strong>4.1.1. ¿Que es el PM10?</strong></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-mapa"><strong>4.1.2. Interpretación Mapa:</strong></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-pm2-5"><strong>4.2. Variable PM2.5:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#que-es-el-pm2-5"><strong>4.2.1. ¿Que es el PM2.5?</strong></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-mapa"><strong>4.2.2. Interpretación del Mapa:</strong></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusiones"><strong>5. Conclusiones:</strong></a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="actividad-georeferenciacion">
+<h1><strong>Actividad Georeferenciación:</strong><a class="headerlink" href="#actividad-georeferenciacion" title="Link to this heading">#</a></h1>
+<section id="importar-librerias-datos-y-shapefiles">
+<h2><strong>1. Importar Librerias, Datos y Shapefiles:</strong><a class="headerlink" href="#importar-librerias-datos-y-shapefiles" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Fuente de los datos: <a class="reference external" href="https://www.datos.gov.co/Ambiente-y-Desarrollo-Sostenible/Calidad-Del-Aire-En-Colombia-Promedio-Anual-/kekd-7v7h/about_data">https://www.datos.gov.co/Ambiente-y-Desarrollo-Sostenible/Calidad-Del-Aire-En-Colombia-Promedio-Anual-/kekd-7v7h/about_data</a></p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">=</span><span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">&quot;Calidad_Del_Aire.csv&quot;</span><span class="p">)</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">set_option</span><span class="p">(</span><span class="s1">&#39;display.max_columns&#39;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+<span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>ID Estacion</th>
+      <th>Autoridad Ambiental</th>
+      <th>Estación</th>
+      <th>Latitud</th>
+      <th>Longitud</th>
+      <th>Variable</th>
+      <th>Unidades</th>
+      <th>Tiempo de exposición (horas)</th>
+      <th>Año</th>
+      <th>Promedio</th>
+      <th>Suma</th>
+      <th>No. de datos</th>
+      <th>Representatividad Temporal</th>
+      <th>Excedencias limite actual</th>
+      <th>Porcentaje excedencias limite actual</th>
+      <th>Mediana</th>
+      <th>Percentil 98</th>
+      <th>Máximo</th>
+      <th>Fechas/horas del máximo</th>
+      <th>Mínimo</th>
+      <th>Fechas/horas del mínimo</th>
+      <th>Días de excedencias</th>
+      <th>Código del Departamento</th>
+      <th>Nombre del Departamento</th>
+      <th>Código del Municipio</th>
+      <th>Nombre del Municipio</th>
+      <th>Tipo de Estación</th>
+      <th>Ubicacion</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>9,020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>DViento</td>
+      <td>deg</td>
+      <td>1</td>
+      <td>2,011</td>
+      <td>256.8</td>
+      <td>321,637.5091</td>
+      <td>1,411</td>
+      <td>16.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>244.2</td>
+      <td>350.8</td>
+      <td>359.5</td>
+      <td>29/11/2011 1:00</td>
+      <td>1.3</td>
+      <td>29/11/2011 7:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308.0</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>9,020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>DViento</td>
+      <td>deg</td>
+      <td>24</td>
+      <td>2,011</td>
+      <td>257.4</td>
+      <td>14,984.01</td>
+      <td>59</td>
+      <td>16.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>257.9</td>
+      <td>304.2</td>
+      <td>336.8</td>
+      <td>16/11/2011 0:00</td>
+      <td>99.7</td>
+      <td>8/11/2011 0:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308.0</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>9,020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>PLiquida</td>
+      <td>mm</td>
+      <td>1</td>
+      <td>2,011</td>
+      <td>4</td>
+      <td>293.5</td>
+      <td>74</td>
+      <td>1.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>2.8</td>
+      <td>12.8</td>
+      <td>23</td>
+      <td>20/12/2011 2:00</td>
+      <td>1.5</td>
+      <td>07/11/2011 23:00:00 - 08/11/2011 05:00:00 - 13...</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308.0</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>9,020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>P</td>
+      <td>mmHg</td>
+      <td>1</td>
+      <td>2,011</td>
+      <td>645.9</td>
+      <td>2,917,013.928</td>
+      <td>4,516</td>
+      <td>52.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>646.1</td>
+      <td>648.1</td>
+      <td>649.8</td>
+      <td>12/09/2011 10:00</td>
+      <td>641.6</td>
+      <td>27/10/2011 17:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308.0</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>9,020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>P</td>
+      <td>mmHg</td>
+      <td>24</td>
+      <td>2,011</td>
+      <td>645.9</td>
+      <td>121,434.69</td>
+      <td>188</td>
+      <td>52.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>645.9</td>
+      <td>647.2</td>
+      <td>647.9</td>
+      <td>20/10/2011 0:00</td>
+      <td>644</td>
+      <td>27/10/2011 0:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308.0</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">gdf_DPTO</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s2">&quot;Departamento/MGN_DPTO_POLITICO.shp&quot;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span>
+<span class="n">gdf_MPIO</span> <span class="o">=</span> <span class="n">gpd</span><span class="o">.</span><span class="n">read_file</span><span class="p">(</span><span class="s2">&quot;Municipio/MGN_ADM_MPIO_GRAFICO.shp&quot;</span><span class="p">,</span><span class="n">encoding</span><span class="o">=</span><span class="s1">&#39;utf-8&#39;</span><span class="p">)</span>  
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">gdf_DPTO</span><span class="o">.</span><span class="n">columns</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index([&#39;DPTO_CCDGO&#39;, &#39;DPTO_CNMBR&#39;, &#39;DPTO_ANO_C&#39;, &#39;DPTO_ACT_A&#39;, &#39;DPTO_NAREA&#39;,
+       &#39;DPTO_CSMBL&#39;, &#39;DPTO_VGNC&#39;, &#39;Shape_Leng&#39;, &#39;Shape_Area&#39;, &#39;geometry&#39;],
+      dtype=&#39;object&#39;)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">gdf_MPIO</span><span class="o">.</span><span class="n">columns</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index([&#39;dpto_ccdgo&#39;, &#39;mpio_ccdgo&#39;, &#39;mpio_cdpmp&#39;, &#39;dpto_cnmbr&#39;, &#39;mpio_cnmbr&#39;,
+       &#39;mpio_crslc&#39;, &#39;mpio_tipo&#39;, &#39;mpio_narea&#39;, &#39;mpio_nano&#39;, &#39;shape_Leng&#39;,
+       &#39;shape_Area&#39;, &#39;geometry&#39;],
+      dtype=&#39;object&#39;)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">columns</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index([&#39;ID Estacion&#39;, &#39;Autoridad Ambiental&#39;, &#39;Estación&#39;, &#39;Latitud&#39;, &#39;Longitud&#39;,
+       &#39;Variable&#39;, &#39;Unidades&#39;, &#39;Tiempo de exposición (horas)&#39;, &#39;Año&#39;,
+       &#39;Promedio&#39;, &#39;Suma&#39;, &#39;No. de datos&#39;, &#39;Representatividad Temporal&#39;,
+       &#39;Excedencias limite actual&#39;, &#39;Porcentaje excedencias limite actual&#39;,
+       &#39;Mediana&#39;, &#39;Percentil 98&#39;, &#39;Máximo&#39;, &#39;Fechas/horas del máximo&#39;,
+       &#39;Mínimo&#39;, &#39;Fechas/horas del mínimo&#39;, &#39;Días de excedencias&#39;,
+       &#39;Código del Departamento&#39;, &#39;Nombre del Departamento&#39;,
+       &#39;Código del Municipio&#39;, &#39;Nombre del Municipio&#39;, &#39;Tipo de Estación&#39;,
+       &#39;Ubicacion&#39;],
+      dtype=&#39;object&#39;)
+</pre></div>
+</div>
+</div>
+</div>
+<section id="funciones">
+<h3><strong>1.1. Funciones:</strong><a class="headerlink" href="#funciones" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">resumen_categorias</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">columna</span><span class="p">):</span>
+    <span class="n">conteo</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">columna</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">(</span><span class="n">dropna</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">porcentaje</span> <span class="o">=</span> <span class="p">(</span><span class="n">conteo</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span> <span class="o">*</span> <span class="mi">100</span>
+
+    <span class="n">tabla</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+        <span class="s1">&#39;Conteo&#39;</span><span class="p">:</span> <span class="n">conteo</span><span class="p">,</span>
+        <span class="s1">&#39;Porcentaje (%)&#39;</span><span class="p">:</span> <span class="n">porcentaje</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+    <span class="p">})</span>
+
+    <span class="k">return</span> <span class="n">tabla</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="observacion-de-los-datos">
+<h2><strong>2. Observación de los Datos:</strong><a class="headerlink" href="#observacion-de-los-datos" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
+RangeIndex: 28732 entries, 0 to 28731
+Data columns (total 28 columns):
+ #   Column                                Non-Null Count  Dtype  
+---  ------                                --------------  -----  
+ 0   ID Estacion                           28732 non-null  object 
+ 1   Autoridad Ambiental                   28732 non-null  object 
+ 2   Estación                              28732 non-null  object 
+ 3   Latitud                               28732 non-null  float64
+ 4   Longitud                              28732 non-null  float64
+ 5   Variable                              28732 non-null  object 
+ 6   Unidades                              28732 non-null  object 
+ 7   Tiempo de exposición (horas)          28732 non-null  int64  
+ 8   Año                                   28732 non-null  object 
+ 9   Promedio                              28732 non-null  object 
+ 10  Suma                                  28732 non-null  object 
+ 11  No. de datos                          28732 non-null  object 
+ 12  Representatividad Temporal            28584 non-null  float64
+ 13  Excedencias limite actual             28732 non-null  int64  
+ 14  Porcentaje excedencias limite actual  28732 non-null  float64
+ 15  Mediana                               28732 non-null  object 
+ 16  Percentil 98                          28732 non-null  object 
+ 17  Máximo                                28732 non-null  object 
+ 18  Fechas/horas del máximo               28732 non-null  object 
+ 19  Mínimo                                28732 non-null  object 
+ 20  Fechas/horas del mínimo               28732 non-null  object 
+ 21  Días de excedencias                   28732 non-null  int64  
+ 22  Código del Departamento               28732 non-null  int64  
+ 23  Nombre del Departamento               28732 non-null  object 
+ 24  Código del Municipio                  28728 non-null  float64
+ 25  Nombre del Municipio                  28732 non-null  object 
+ 26  Tipo de Estación                      28730 non-null  object 
+ 27  Ubicacion                             28732 non-null  object 
+dtypes: float64(5), int64(4), object(19)
+memory usage: 6.1+ MB
+</pre></div>
+</div>
+</div>
+</div>
+<p>Note que es necesario corregir el tipo de algunas variables para poder trabajar mejor:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Limpiar Año (quitar comas y convertir a int)</span>
+<span class="n">df</span><span class="p">[</span><span class="s2">&quot;Año&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;Año&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+
+<span class="c1"># Convertir variables numéricas (quitar comas y forzar a float)</span>
+<span class="n">cols_numericas</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;Promedio&quot;</span><span class="p">,</span> <span class="s2">&quot;Suma&quot;</span><span class="p">,</span> <span class="s2">&quot;No. de datos&quot;</span><span class="p">,</span> <span class="s2">&quot;Mediana&quot;</span><span class="p">,</span> 
+                  <span class="s2">&quot;Percentil 98&quot;</span><span class="p">,</span> <span class="s2">&quot;Máximo&quot;</span><span class="p">,</span> <span class="s2">&quot;Mínimo&quot;</span><span class="p">]</span>
+
+<span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">cols_numericas</span><span class="p">:</span>
+    <span class="n">df</span><span class="p">[</span><span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+
+<span class="c1"># Corregir códigos de municipio (sin decimales)</span>
+<span class="n">df</span><span class="p">[</span><span class="s2">&quot;Código del Municipio&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;Código del Municipio&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">&quot;Int64&quot;</span><span class="p">)</span>
+
+<span class="c1"># Corregir ID Estacion (como string limpio)</span>
+<span class="n">df</span><span class="p">[</span><span class="s2">&quot;ID Estacion&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;ID Estacion&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Verificamos que si se hayan realizado los cambios pertienentes:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
+RangeIndex: 28732 entries, 0 to 28731
+Data columns (total 28 columns):
+ #   Column                                Non-Null Count  Dtype  
+---  ------                                --------------  -----  
+ 0   ID Estacion                           28732 non-null  object 
+ 1   Autoridad Ambiental                   28732 non-null  object 
+ 2   Estación                              28732 non-null  object 
+ 3   Latitud                               28732 non-null  float64
+ 4   Longitud                              28732 non-null  float64
+ 5   Variable                              28732 non-null  object 
+ 6   Unidades                              28732 non-null  object 
+ 7   Tiempo de exposición (horas)          28732 non-null  int64  
+ 8   Año                                   28732 non-null  int64  
+ 9   Promedio                              28732 non-null  float64
+ 10  Suma                                  28732 non-null  float64
+ 11  No. de datos                          28732 non-null  float64
+ 12  Representatividad Temporal            28584 non-null  float64
+ 13  Excedencias limite actual             28732 non-null  int64  
+ 14  Porcentaje excedencias limite actual  28732 non-null  float64
+ 15  Mediana                               28732 non-null  float64
+ 16  Percentil 98                          28732 non-null  float64
+ 17  Máximo                                28732 non-null  float64
+ 18  Fechas/horas del máximo               28732 non-null  object 
+ 19  Mínimo                                28732 non-null  float64
+ 20  Fechas/horas del mínimo               28732 non-null  object 
+ 21  Días de excedencias                   28732 non-null  int64  
+ 22  Código del Departamento               28732 non-null  int64  
+ 23  Nombre del Departamento               28732 non-null  object 
+ 24  Código del Municipio                  28728 non-null  Int64  
+ 25  Nombre del Municipio                  28732 non-null  object 
+ 26  Tipo de Estación                      28730 non-null  object 
+ 27  Ubicacion                             28732 non-null  object 
+dtypes: Int64(1), float64(11), int64(5), object(11)
+memory usage: 6.2+ MB
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>ID Estacion</th>
+      <th>Autoridad Ambiental</th>
+      <th>Estación</th>
+      <th>Latitud</th>
+      <th>Longitud</th>
+      <th>Variable</th>
+      <th>Unidades</th>
+      <th>Tiempo de exposición (horas)</th>
+      <th>Año</th>
+      <th>Promedio</th>
+      <th>Suma</th>
+      <th>No. de datos</th>
+      <th>Representatividad Temporal</th>
+      <th>Excedencias limite actual</th>
+      <th>Porcentaje excedencias limite actual</th>
+      <th>Mediana</th>
+      <th>Percentil 98</th>
+      <th>Máximo</th>
+      <th>Fechas/horas del máximo</th>
+      <th>Mínimo</th>
+      <th>Fechas/horas del mínimo</th>
+      <th>Días de excedencias</th>
+      <th>Código del Departamento</th>
+      <th>Nombre del Departamento</th>
+      <th>Código del Municipio</th>
+      <th>Nombre del Municipio</th>
+      <th>Tipo de Estación</th>
+      <th>Ubicacion</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>9020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>DViento</td>
+      <td>deg</td>
+      <td>1</td>
+      <td>2011</td>
+      <td>256.8</td>
+      <td>3.216375e+05</td>
+      <td>1411.0</td>
+      <td>16.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>244.2</td>
+      <td>350.8</td>
+      <td>359.5</td>
+      <td>29/11/2011 1:00</td>
+      <td>1.3</td>
+      <td>29/11/2011 7:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>9020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>DViento</td>
+      <td>deg</td>
+      <td>24</td>
+      <td>2011</td>
+      <td>257.4</td>
+      <td>1.498401e+04</td>
+      <td>59.0</td>
+      <td>16.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>257.9</td>
+      <td>304.2</td>
+      <td>336.8</td>
+      <td>16/11/2011 0:00</td>
+      <td>99.7</td>
+      <td>8/11/2011 0:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>9020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>PLiquida</td>
+      <td>mm</td>
+      <td>1</td>
+      <td>2011</td>
+      <td>4.0</td>
+      <td>2.935000e+02</td>
+      <td>74.0</td>
+      <td>1.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>2.8</td>
+      <td>12.8</td>
+      <td>23.0</td>
+      <td>20/12/2011 2:00</td>
+      <td>1.5</td>
+      <td>07/11/2011 23:00:00 - 08/11/2011 05:00:00 - 13...</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>9020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>P</td>
+      <td>mmHg</td>
+      <td>1</td>
+      <td>2011</td>
+      <td>645.9</td>
+      <td>2.917014e+06</td>
+      <td>4516.0</td>
+      <td>52.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>646.1</td>
+      <td>648.1</td>
+      <td>649.8</td>
+      <td>12/09/2011 10:00</td>
+      <td>641.6</td>
+      <td>27/10/2011 17:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>9020</td>
+      <td>AMVA</td>
+      <td>I.E. COL. COLOMBIA</td>
+      <td>6.378517</td>
+      <td>-75.443986</td>
+      <td>P</td>
+      <td>mmHg</td>
+      <td>24</td>
+      <td>2011</td>
+      <td>645.9</td>
+      <td>1.214347e+05</td>
+      <td>188.0</td>
+      <td>52.0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>645.9</td>
+      <td>647.2</td>
+      <td>647.9</td>
+      <td>20/10/2011 0:00</td>
+      <td>644.0</td>
+      <td>27/10/2011 0:00</td>
+      <td>0</td>
+      <td>5</td>
+      <td>ANTIOQUIA</td>
+      <td>5308</td>
+      <td>GIRARDOTA</td>
+      <td>Fija</td>
+      <td>POINT (-75.443986 6.378517)</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df</span><span class="o">.</span><span class="n">tail</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>ID Estacion</th>
+      <th>Autoridad Ambiental</th>
+      <th>Estación</th>
+      <th>Latitud</th>
+      <th>Longitud</th>
+      <th>Variable</th>
+      <th>Unidades</th>
+      <th>Tiempo de exposición (horas)</th>
+      <th>Año</th>
+      <th>Promedio</th>
+      <th>Suma</th>
+      <th>No. de datos</th>
+      <th>Representatividad Temporal</th>
+      <th>Excedencias limite actual</th>
+      <th>Porcentaje excedencias limite actual</th>
+      <th>Mediana</th>
+      <th>Percentil 98</th>
+      <th>Máximo</th>
+      <th>Fechas/horas del máximo</th>
+      <th>Mínimo</th>
+      <th>Fechas/horas del mínimo</th>
+      <th>Días de excedencias</th>
+      <th>Código del Departamento</th>
+      <th>Nombre del Departamento</th>
+      <th>Código del Municipio</th>
+      <th>Nombre del Municipio</th>
+      <th>Tipo de Estación</th>
+      <th>Ubicacion</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>28727</th>
+      <td>31876</td>
+      <td>SDA</td>
+      <td>MÓVIL FONTIBÓN</td>
+      <td>4.667694</td>
+      <td>-74.148861</td>
+      <td>PM10</td>
+      <td>ugm3</td>
+      <td>24</td>
+      <td>2023</td>
+      <td>53.5</td>
+      <td>17484.66</td>
+      <td>327.0</td>
+      <td>90.0</td>
+      <td>45</td>
+      <td>13.76</td>
+      <td>53.1</td>
+      <td>90.9</td>
+      <td>101.5</td>
+      <td>31/08/2023 0:00</td>
+      <td>16.4</td>
+      <td>8/01/2023 0:00</td>
+      <td>45</td>
+      <td>11</td>
+      <td>Bogotá, D.C.</td>
+      <td>11001</td>
+      <td>Bogota, D.C.</td>
+      <td>Fija</td>
+      <td>POINT (-74.148861 4.667694)</td>
+    </tr>
+    <tr>
+      <th>28728</th>
+      <td>31876</td>
+      <td>SDA</td>
+      <td>MÓVIL FONTIBÓN</td>
+      <td>4.667694</td>
+      <td>-74.148861</td>
+      <td>PM2.5</td>
+      <td>ugm3</td>
+      <td>1</td>
+      <td>2023</td>
+      <td>21.5</td>
+      <td>164994.30</td>
+      <td>7660.0</td>
+      <td>87.0</td>
+      <td>978</td>
+      <td>12.77</td>
+      <td>18.9</td>
+      <td>57.4</td>
+      <td>106.8</td>
+      <td>28/09/2023 21:00</td>
+      <td>0.4</td>
+      <td>2023-10-29 12:00:00 - 2023-11-04 20:00:00</td>
+      <td>215</td>
+      <td>11</td>
+      <td>Bogotá, D.C.</td>
+      <td>11001</td>
+      <td>Bogota, D.C.</td>
+      <td>Fija</td>
+      <td>POINT (-74.148861 4.667694)</td>
+    </tr>
+    <tr>
+      <th>28729</th>
+      <td>31876</td>
+      <td>SDA</td>
+      <td>MÓVIL FONTIBÓN</td>
+      <td>4.667694</td>
+      <td>-74.148861</td>
+      <td>PM2.5</td>
+      <td>ugm3</td>
+      <td>24</td>
+      <td>2023</td>
+      <td>21.6</td>
+      <td>6918.81</td>
+      <td>321.0</td>
+      <td>88.0</td>
+      <td>19</td>
+      <td>5.92</td>
+      <td>20.9</td>
+      <td>41.2</td>
+      <td>50.1</td>
+      <td>30/11/2023 0:00</td>
+      <td>3.8</td>
+      <td>29/10/2023 0:00</td>
+      <td>19</td>
+      <td>11</td>
+      <td>Bogotá, D.C.</td>
+      <td>11001</td>
+      <td>Bogota, D.C.</td>
+      <td>Fija</td>
+      <td>POINT (-74.148861 4.667694)</td>
+    </tr>
+    <tr>
+      <th>28730</th>
+      <td>31876</td>
+      <td>SDA</td>
+      <td>MÓVIL FONTIBÓN</td>
+      <td>4.667694</td>
+      <td>-74.148861</td>
+      <td>SO2</td>
+      <td>ugm3</td>
+      <td>1</td>
+      <td>2023</td>
+      <td>3.8</td>
+      <td>29827.29</td>
+      <td>7801.0</td>
+      <td>89.0</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2.4</td>
+      <td>19.3</td>
+      <td>84.6</td>
+      <td>14/10/2023 8:00</td>
+      <td>0.0</td>
+      <td>2023-01-12 03:00:00 - 2023-01-12 06:00:00 - 20...</td>
+      <td>0</td>
+      <td>11</td>
+      <td>Bogotá, D.C.</td>
+      <td>11001</td>
+      <td>Bogota, D.C.</td>
+      <td>Fija</td>
+      <td>POINT (-74.148861 4.667694)</td>
+    </tr>
+    <tr>
+      <th>28731</th>
+      <td>31876</td>
+      <td>SDA</td>
+      <td>MÓVIL FONTIBÓN</td>
+      <td>4.667694</td>
+      <td>-74.148861</td>
+      <td>SO2</td>
+      <td>ugm3</td>
+      <td>24</td>
+      <td>2023</td>
+      <td>3.8</td>
+      <td>1254.87</td>
+      <td>329.0</td>
+      <td>90.0</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>3.2</td>
+      <td>11.2</td>
+      <td>21.5</td>
+      <td>18/11/2023 0:00</td>
+      <td>0.5</td>
+      <td>22/08/2023 0:00</td>
+      <td>0</td>
+      <td>11</td>
+      <td>Bogotá, D.C.</td>
+      <td>11001</td>
+      <td>Bogota, D.C.</td>
+      <td>Fija</td>
+      <td>POINT (-74.148861 4.667694)</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p>nos aseguraremos de que las variables que contienen los codigos de los departamentos y municipios tengan el formato correcto:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Convertir a string y rellenar con ceros</span>
+<span class="n">df</span><span class="p">[</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">df</span><span class="p">[</span><span class="s2">&quot;Código del Municipio&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">&quot;Código del Municipio&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">&quot;Int64&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Observamos los registros de cada variable para verificar que no hayan datos mal tabulados o que nos vayan a generar algún inconveniente en nuestro análisis.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Resumen de </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">:&quot;</span><span class="p">)</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">resumen_categorias</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">col</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de ID Estacion:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>ID Estacion</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>99999</th>
+      <td>1176</td>
+      <td>4.09</td>
+    </tr>
+    <tr>
+      <th>8214</th>
+      <td>528</td>
+      <td>1.84</td>
+    </tr>
+    <tr>
+      <th>8213</th>
+      <td>526</td>
+      <td>1.83</td>
+    </tr>
+    <tr>
+      <th>8219</th>
+      <td>500</td>
+      <td>1.74</td>
+    </tr>
+    <tr>
+      <th>8208</th>
+      <td>481</td>
+      <td>1.67</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>31976</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>31993</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>31992</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>31972</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>31983</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>501 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Autoridad Ambiental:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Autoridad Ambiental</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>SDA</th>
+      <td>6042</td>
+      <td>21.03</td>
+    </tr>
+    <tr>
+      <th>AMVA</th>
+      <td>5703</td>
+      <td>19.85</td>
+    </tr>
+    <tr>
+      <th>CORANTIOQUIA</th>
+      <td>2402</td>
+      <td>8.36</td>
+    </tr>
+    <tr>
+      <th>DAGMA</th>
+      <td>2028</td>
+      <td>7.06</td>
+    </tr>
+    <tr>
+      <th>CAR</th>
+      <td>1931</td>
+      <td>6.72</td>
+    </tr>
+    <tr>
+      <th>CORPOBOYACA</th>
+      <td>1521</td>
+      <td>5.29</td>
+    </tr>
+    <tr>
+      <th>CDMB</th>
+      <td>1418</td>
+      <td>4.94</td>
+    </tr>
+    <tr>
+      <th>CORPOCESAR</th>
+      <td>1072</td>
+      <td>3.73</td>
+    </tr>
+    <tr>
+      <th>CORPAMAG</th>
+      <td>1016</td>
+      <td>3.54</td>
+    </tr>
+    <tr>
+      <th>CVC</th>
+      <td>908</td>
+      <td>3.16</td>
+    </tr>
+    <tr>
+      <th>CORPOGUAJIRA</th>
+      <td>780</td>
+      <td>2.71</td>
+    </tr>
+    <tr>
+      <th>EPA BARRANQUILLA</th>
+      <td>767</td>
+      <td>2.67</td>
+    </tr>
+    <tr>
+      <th>CORNARE</th>
+      <td>528</td>
+      <td>1.84</td>
+    </tr>
+    <tr>
+      <th>CORMACARENA</th>
+      <td>495</td>
+      <td>1.72</td>
+    </tr>
+    <tr>
+      <th>AMB</th>
+      <td>492</td>
+      <td>1.71</td>
+    </tr>
+    <tr>
+      <th>CRC</th>
+      <td>295</td>
+      <td>1.03</td>
+    </tr>
+    <tr>
+      <th>CORPOCALDAS</th>
+      <td>208</td>
+      <td>0.72</td>
+    </tr>
+    <tr>
+      <th>CVS</th>
+      <td>188</td>
+      <td>0.65</td>
+    </tr>
+    <tr>
+      <th>CARDER</th>
+      <td>172</td>
+      <td>0.60</td>
+    </tr>
+    <tr>
+      <th>EPA Cartagena</th>
+      <td>142</td>
+      <td>0.49</td>
+    </tr>
+    <tr>
+      <th>CORPONOR</th>
+      <td>123</td>
+      <td>0.43</td>
+    </tr>
+    <tr>
+      <th>CORTOLIMA</th>
+      <td>105</td>
+      <td>0.37</td>
+    </tr>
+    <tr>
+      <th>CORPORINOQUIA</th>
+      <td>72</td>
+      <td>0.25</td>
+    </tr>
+    <tr>
+      <th>EPA CARTAGENA</th>
+      <td>72</td>
+      <td>0.25</td>
+    </tr>
+    <tr>
+      <th>CRA</th>
+      <td>72</td>
+      <td>0.25</td>
+    </tr>
+    <tr>
+      <th>CAR DEL CANAL DEL DIQUE</th>
+      <td>56</td>
+      <td>0.19</td>
+    </tr>
+    <tr>
+      <th>CAM</th>
+      <td>52</td>
+      <td>0.18</td>
+    </tr>
+    <tr>
+      <th>CRQ</th>
+      <td>38</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>CORPONARIÑO</th>
+      <td>22</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>CODECHOCÓ</th>
+      <td>12</td>
+      <td>0.04</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Estación:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Estación</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>KENNEDY</th>
+      <td>527</td>
+      <td>1.83</td>
+    </tr>
+    <tr>
+      <th>C. ALTO RENDIMIENTO</th>
+      <td>526</td>
+      <td>1.83</td>
+    </tr>
+    <tr>
+      <th>TUNAL</th>
+      <td>497</td>
+      <td>1.73</td>
+    </tr>
+    <tr>
+      <th>LAS FERIAS</th>
+      <td>481</td>
+      <td>1.67</td>
+    </tr>
+    <tr>
+      <th>CARVAJAL - SEVILLANA</th>
+      <td>474</td>
+      <td>1.65</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>I.E. JORGE ELIECER G.*</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>ALBANIA_CG*</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>PACHAROCA*</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>UNIVERSIDAD DEL VALLE*</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>KENNEDY*</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>637 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Latitud:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Latitud</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>4.625050</th>
+      <td>528</td>
+      <td>1.84</td>
+    </tr>
+    <tr>
+      <th>4.658467</th>
+      <td>526</td>
+      <td>1.83</td>
+    </tr>
+    <tr>
+      <th>4.690700</th>
+      <td>481</td>
+      <td>1.67</td>
+    </tr>
+    <tr>
+      <th>4.595617</th>
+      <td>474</td>
+      <td>1.65</td>
+    </tr>
+    <tr>
+      <th>4.631767</th>
+      <td>458</td>
+      <td>1.59</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>6.155318</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>5.475471</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>6.554280</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>5.017992</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>5.045647</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>599 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Longitud:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Longitud</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>-74.083967</th>
+      <td>638</td>
+      <td>2.22</td>
+    </tr>
+    <tr>
+      <th>-74.161333</th>
+      <td>528</td>
+      <td>1.84</td>
+    </tr>
+    <tr>
+      <th>-74.082483</th>
+      <td>481</td>
+      <td>1.67</td>
+    </tr>
+    <tr>
+      <th>-74.148583</th>
+      <td>474</td>
+      <td>1.65</td>
+    </tr>
+    <tr>
+      <th>-74.117483</th>
+      <td>458</td>
+      <td>1.59</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>-75.541407</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>-75.598796</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>-74.787290</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>-75.625622</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>-75.511753</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>596 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Variable:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Variable</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>PM10</th>
+      <td>5138</td>
+      <td>17.88</td>
+    </tr>
+    <tr>
+      <th>PM2.5</th>
+      <td>3158</td>
+      <td>10.99</td>
+    </tr>
+    <tr>
+      <th>VViento</th>
+      <td>2508</td>
+      <td>8.73</td>
+    </tr>
+    <tr>
+      <th>DViento</th>
+      <td>2198</td>
+      <td>7.65</td>
+    </tr>
+    <tr>
+      <th>PLiquida</th>
+      <td>1854</td>
+      <td>6.45</td>
+    </tr>
+    <tr>
+      <th>SO2</th>
+      <td>1758</td>
+      <td>6.12</td>
+    </tr>
+    <tr>
+      <th>TAire2</th>
+      <td>1668</td>
+      <td>5.81</td>
+    </tr>
+    <tr>
+      <th>O3</th>
+      <td>1481</td>
+      <td>5.15</td>
+    </tr>
+    <tr>
+      <th>HAire2</th>
+      <td>1386</td>
+      <td>4.82</td>
+    </tr>
+    <tr>
+      <th>P</th>
+      <td>1346</td>
+      <td>4.68</td>
+    </tr>
+    <tr>
+      <th>RGlobal</th>
+      <td>1200</td>
+      <td>4.18</td>
+    </tr>
+    <tr>
+      <th>NO2</th>
+      <td>1140</td>
+      <td>3.97</td>
+    </tr>
+    <tr>
+      <th>CO</th>
+      <td>1123</td>
+      <td>3.91</td>
+    </tr>
+    <tr>
+      <th>HAire10</th>
+      <td>722</td>
+      <td>2.51</td>
+    </tr>
+    <tr>
+      <th>TAire10</th>
+      <td>668</td>
+      <td>2.32</td>
+    </tr>
+    <tr>
+      <th>PST</th>
+      <td>482</td>
+      <td>1.68</td>
+    </tr>
+    <tr>
+      <th>NO</th>
+      <td>474</td>
+      <td>1.65</td>
+    </tr>
+    <tr>
+      <th>HAire</th>
+      <td>150</td>
+      <td>0.52</td>
+    </tr>
+    <tr>
+      <th>TAire</th>
+      <td>146</td>
+      <td>0.51</td>
+    </tr>
+    <tr>
+      <th>RUVb</th>
+      <td>132</td>
+      <td>0.46</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Unidades:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Unidades</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>ugm3</th>
+      <td>14754</td>
+      <td>51.35</td>
+    </tr>
+    <tr>
+      <th>ms</th>
+      <td>2508</td>
+      <td>8.73</td>
+    </tr>
+    <tr>
+      <th>Celsius</th>
+      <td>2482</td>
+      <td>8.64</td>
+    </tr>
+    <tr>
+      <th>perc</th>
+      <td>2258</td>
+      <td>7.86</td>
+    </tr>
+    <tr>
+      <th>deg</th>
+      <td>2198</td>
+      <td>7.65</td>
+    </tr>
+    <tr>
+      <th>mm</th>
+      <td>1854</td>
+      <td>6.45</td>
+    </tr>
+    <tr>
+      <th>mmHg</th>
+      <td>1346</td>
+      <td>4.68</td>
+    </tr>
+    <tr>
+      <th>Wm2</th>
+      <td>1200</td>
+      <td>4.18</td>
+    </tr>
+    <tr>
+      <th>MEDh</th>
+      <td>132</td>
+      <td>0.46</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Tiempo de exposición (horas):
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Tiempo de exposición (horas)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>24</th>
+      <td>14894</td>
+      <td>51.84</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>12036</td>
+      <td>41.89</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>1592</td>
+      <td>5.54</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>210</td>
+      <td>0.73</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Año:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Año</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2022</th>
+      <td>3882</td>
+      <td>13.51</td>
+    </tr>
+    <tr>
+      <th>2021</th>
+      <td>3720</td>
+      <td>12.95</td>
+    </tr>
+    <tr>
+      <th>2020</th>
+      <td>3196</td>
+      <td>11.12</td>
+    </tr>
+    <tr>
+      <th>2017</th>
+      <td>2705</td>
+      <td>9.41</td>
+    </tr>
+    <tr>
+      <th>2018</th>
+      <td>2310</td>
+      <td>8.04</td>
+    </tr>
+    <tr>
+      <th>2016</th>
+      <td>1932</td>
+      <td>6.72</td>
+    </tr>
+    <tr>
+      <th>2019</th>
+      <td>1864</td>
+      <td>6.49</td>
+    </tr>
+    <tr>
+      <th>2013</th>
+      <td>1824</td>
+      <td>6.35</td>
+    </tr>
+    <tr>
+      <th>2015</th>
+      <td>1806</td>
+      <td>6.29</td>
+    </tr>
+    <tr>
+      <th>2014</th>
+      <td>1728</td>
+      <td>6.01</td>
+    </tr>
+    <tr>
+      <th>2012</th>
+      <td>1618</td>
+      <td>5.63</td>
+    </tr>
+    <tr>
+      <th>2011</th>
+      <td>1294</td>
+      <td>4.50</td>
+    </tr>
+    <tr>
+      <th>2023</th>
+      <td>853</td>
+      <td>2.97</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Promedio:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Promedio</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0.1</th>
+      <td>475</td>
+      <td>1.65</td>
+    </tr>
+    <tr>
+      <th>1.0</th>
+      <td>364</td>
+      <td>1.27</td>
+    </tr>
+    <tr>
+      <th>1.4</th>
+      <td>218</td>
+      <td>0.76</td>
+    </tr>
+    <tr>
+      <th>0.2</th>
+      <td>209</td>
+      <td>0.73</td>
+    </tr>
+    <tr>
+      <th>1.2</th>
+      <td>184</td>
+      <td>0.64</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>633.4</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>460.0</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>459.9</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>804.2</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>802.6</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>2823 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Suma:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Suma</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>47.00</th>
+      <td>108</td>
+      <td>0.38</td>
+    </tr>
+    <tr>
+      <th>2.00</th>
+      <td>54</td>
+      <td>0.19</td>
+    </tr>
+    <tr>
+      <th>120.40</th>
+      <td>8</td>
+      <td>0.03</td>
+    </tr>
+    <tr>
+      <th>105.02</th>
+      <td>8</td>
+      <td>0.03</td>
+    </tr>
+    <tr>
+      <th>968.80</th>
+      <td>6</td>
+      <td>0.02</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>4138.50</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>68449.27</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>2833.56</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>5657128.80</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>5640849.80</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>14463 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de No. de datos:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>No. de datos</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>365.0</th>
+      <td>375</td>
+      <td>1.31</td>
+    </tr>
+    <tr>
+      <th>31.0</th>
+      <td>274</td>
+      <td>0.95</td>
+    </tr>
+    <tr>
+      <th>364.0</th>
+      <td>266</td>
+      <td>0.93</td>
+    </tr>
+    <tr>
+      <th>363.0</th>
+      <td>244</td>
+      <td>0.85</td>
+    </tr>
+    <tr>
+      <th>361.0</th>
+      <td>187</td>
+      <td>0.65</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>6985.0</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>6945.0</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>6076.0</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>7823.0</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>7039.0</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>3821 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Representatividad Temporal:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Representatividad Temporal</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>99.0</th>
+      <td>1547</td>
+      <td>5.38</td>
+    </tr>
+    <tr>
+      <th>100.0</th>
+      <td>1368</td>
+      <td>4.76</td>
+    </tr>
+    <tr>
+      <th>98.0</th>
+      <td>1171</td>
+      <td>4.08</td>
+    </tr>
+    <tr>
+      <th>97.0</th>
+      <td>1073</td>
+      <td>3.73</td>
+    </tr>
+    <tr>
+      <th>96.0</th>
+      <td>955</td>
+      <td>3.32</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>103.0</th>
+      <td>6</td>
+      <td>0.02</td>
+    </tr>
+    <tr>
+      <th>102.0</th>
+      <td>6</td>
+      <td>0.02</td>
+    </tr>
+    <tr>
+      <th>112.0</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>167.0</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>115.0</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+  </tbody>
+</table>
+<p>108 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Excedencias limite actual:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Excedencias limite actual</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>23462</td>
+      <td>81.66</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>752</td>
+      <td>2.62</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>415</td>
+      <td>1.44</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>259</td>
+      <td>0.90</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>206</td>
+      <td>0.72</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>1201</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>208</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>1415</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>914</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>840</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>608 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Porcentaje excedencias limite actual:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Porcentaje excedencias limite actual</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0.00</th>
+      <td>23464</td>
+      <td>81.67</td>
+    </tr>
+    <tr>
+      <th>0.28</th>
+      <td>70</td>
+      <td>0.24</td>
+    </tr>
+    <tr>
+      <th>0.01</th>
+      <td>57</td>
+      <td>0.20</td>
+    </tr>
+    <tr>
+      <th>0.05</th>
+      <td>54</td>
+      <td>0.19</td>
+    </tr>
+    <tr>
+      <th>0.04</th>
+      <td>53</td>
+      <td>0.18</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>7.95</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>4.45</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>20.20</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>13.76</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>5.92</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>1059 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Mediana:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Mediana</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0.0</th>
+      <td>1405</td>
+      <td>4.89</td>
+    </tr>
+    <tr>
+      <th>1.0</th>
+      <td>395</td>
+      <td>1.37</td>
+    </tr>
+    <tr>
+      <th>0.9</th>
+      <td>225</td>
+      <td>0.78</td>
+    </tr>
+    <tr>
+      <th>0.8</th>
+      <td>211</td>
+      <td>0.73</td>
+    </tr>
+    <tr>
+      <th>1.2</th>
+      <td>194</td>
+      <td>0.68</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>527.6</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>586.8</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>455.5</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>436.9</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>771.0</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>2652 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Percentil 98:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Percentil 98</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>1.0</th>
+      <td>256</td>
+      <td>0.89</td>
+    </tr>
+    <tr>
+      <th>1.3</th>
+      <td>116</td>
+      <td>0.40</td>
+    </tr>
+    <tr>
+      <th>1.7</th>
+      <td>108</td>
+      <td>0.38</td>
+    </tr>
+    <tr>
+      <th>2.2</th>
+      <td>108</td>
+      <td>0.38</td>
+    </tr>
+    <tr>
+      <th>1.6</th>
+      <td>106</td>
+      <td>0.37</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>113.6</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>978.6</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>874.4</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>2093.9</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>1452.1</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>3592 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Máximo:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Máximo</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>360.0</th>
+      <td>572</td>
+      <td>1.99</td>
+    </tr>
+    <tr>
+      <th>100.0</th>
+      <td>209</td>
+      <td>0.73</td>
+    </tr>
+    <tr>
+      <th>359.9</th>
+      <td>164</td>
+      <td>0.57</td>
+    </tr>
+    <tr>
+      <th>1.0</th>
+      <td>162</td>
+      <td>0.56</td>
+    </tr>
+    <tr>
+      <th>359.8</th>
+      <td>94</td>
+      <td>0.33</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>18.3</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>1341.2</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>4421.4</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>2159.7</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>50.1</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>4214 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Fechas/horas del máximo:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Fechas/horas del máximo</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>01/07/2016 01:00:00 - 01/07/2016 02:00:00 - 01/07/2016 03:00:00 - 01/07/2016 04:00:00 - 01/07/2016 05:00:00 - 01/07/2016 06:00:00 - 01/07/2016 07:00:00 - 01/07/2016 08:00:00 - 01/07/2016 09:00:00 - 01/07/2016 10:00:00 - 01/07/2016 11:00:00 - 01/07/2016 12:00:00 - 01/07/2016 13:00:00 - 01/07/2016 14:00:00 - 01/07/2016 15:00:00 - 01/07/2016 16:00:00 - 01/07/2016 17:00:00 - 01/07/2016 18:00:00 - 01/07/2016 19:00:00 - 01/07/2016 20:00:00 - 01/07/2016 21:00:00 - 01/07/2016 22:00:00 - 01/07/2016 23:00:00 - 02/07/2016 00:00:00 - 02/07/2016 01:00:00 - 02/07/2016 02:00:00 - 02/07/2016 03:00:00 - 02/07/2016 04:00:00 - 02/07/2016 05:00:00 - 02/07/2016 06:00:00 - 02/07/2016 07:00:00 - 02/07/2016 08:00:00 - 02/07/2016 09:00:00 - 02/07/2016 10:00:00 - 02/07/2016 11:00:00 - 02/07/2016 12:00:00 - 02/07/2016 13:00:00 - 02/07/2016 14:00:00 - 02/07/2016 15:00:00 - 02/07/2016 16:00:00 - 02/07/2016 17:00:00 - 02/07/2016 18:00:00 - 02/07/2016 19:00:00 - 02/07/2016 20:00:00 - 02/07/2016 21:00:00 - 02/07/2016 22:00:00 - 02/07/2016 23:00:00</th>
+      <td>90</td>
+      <td>0.31</td>
+    </tr>
+    <tr>
+      <th>19/03/2020 12:00</th>
+      <td>82</td>
+      <td>0.29</td>
+    </tr>
+    <tr>
+      <th>44617.5</th>
+      <td>70</td>
+      <td>0.24</td>
+    </tr>
+    <tr>
+      <th>6/03/2021 12:00</th>
+      <td>64</td>
+      <td>0.22</td>
+    </tr>
+    <tr>
+      <th>28/03/2019 0:00</th>
+      <td>60</td>
+      <td>0.21</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>3/02/2023 9:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>1/01/2023 4:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>18/08/2023 12:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>5/08/2023 0:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>13/12/2023 20:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>9695 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Mínimo:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Mínimo</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0.0</th>
+      <td>6024</td>
+      <td>20.97</td>
+    </tr>
+    <tr>
+      <th>1.0</th>
+      <td>1173</td>
+      <td>4.08</td>
+    </tr>
+    <tr>
+      <th>0.1</th>
+      <td>929</td>
+      <td>3.23</td>
+    </tr>
+    <tr>
+      <th>0.2</th>
+      <td>808</td>
+      <td>2.81</td>
+    </tr>
+    <tr>
+      <th>0.3</th>
+      <td>667</td>
+      <td>2.32</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>139.6</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>148.4</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>165.6</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>81.7</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>156.4</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>1532 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Fechas/horas del mínimo:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Fechas/horas del mínimo</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>01/07/2016 01:00:00 - 01/07/2016 02:00:00 - 01/07/2016 03:00:00 - 01/07/2016 04:00:00 - 01/07/2016 05:00:00 - 01/07/2016 06:00:00 - 01/07/2016 07:00:00 - 01/07/2016 08:00:00 - 01/07/2016 09:00:00 - 01/07/2016 10:00:00 - 01/07/2016 11:00:00 - 01/07/2016 12:00:00 - 01/07/2016 13:00:00 - 01/07/2016 14:00:00 - 01/07/2016 15:00:00 - 01/07/2016 16:00:00 - 01/07/2016 17:00:00 - 01/07/2016 18:00:00 - 01/07/2016 19:00:00 - 01/07/2016 20:00:00 - 01/07/2016 21:00:00 - 01/07/2016 22:00:00 - 01/07/2016 23:00:00 - 02/07/2016 00:00:00 - 02/07/2016 01:00:00 - 02/07/2016 02:00:00 - 02/07/2016 03:00:00 - 02/07/2016 04:00:00 - 02/07/2016 05:00:00 - 02/07/2016 06:00:00 - 02/07/2016 07:00:00 - 02/07/2016 08:00:00 - 02/07/2016 09:00:00 - 02/07/2016 10:00:00 - 02/07/2016 11:00:00 - 02/07/2016 12:00:00 - 02/07/2016 13:00:00 - 02/07/2016 14:00:00 - 02/07/2016 15:00:00 - 02/07/2016 16:00:00 - 02/07/2016 17:00:00 - 02/07/2016 18:00:00 - 02/07/2016 19:00:00 - 02/07/2016 20:00:00 - 02/07/2016 21:00:00 - 02/07/2016 22:00:00 - 02/07/2016 23:00:00</th>
+      <td>90</td>
+      <td>0.31</td>
+    </tr>
+    <tr>
+      <th>01/07/2016 00:00:00 - 02/07/2016 00:00:00</th>
+      <td>54</td>
+      <td>0.19</td>
+    </tr>
+    <tr>
+      <th>9/10/2014 0:00</th>
+      <td>50</td>
+      <td>0.17</td>
+    </tr>
+    <tr>
+      <th>11/01/2021 12:00</th>
+      <td>48</td>
+      <td>0.17</td>
+    </tr>
+    <tr>
+      <th>10/05/2016 0:00</th>
+      <td>46</td>
+      <td>0.16</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>2023-03-14 02:00:00 - 2023-05-27 07:00:00 - 2023-05-27 08:00:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>21/06/2023 21:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>2023-01-04 04:00:00 - 2023-01-04 05:00:00 - 2023-01-07 23:00:00 - 2023-01-16 17:00:00 - 2023-02-03 18:00:00 - 2023-03-17 17:00:00 - 2023-08-01 20:00:00 - 2023-08-05 18:00:00 - 2023-08-06 15:00:00 - 2023-08-07 17:00:00 - 2023-08-14 15:00:00 - 2023-08-18 01:00:00 - 2023-08-21 15:00:00 - 2023-08-22 16:00:00 - 2023-08-26 16:00:00 - 2023-08-30 17:00:00 - 2023-12-01 15:00:00 - 2023-12-09 17:00:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>2023-06-18 00:00:00 - 2023-10-28 00:00:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>9/12/2023 18:00</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>10200 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Días de excedencias:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Días de excedencias</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>23464</td>
+      <td>81.67</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>856</td>
+      <td>2.98</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>450</td>
+      <td>1.57</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>262</td>
+      <td>0.91</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>247</td>
+      <td>0.86</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>163</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>86</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>201</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>299</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>245</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>256 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Código del Departamento:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Código del Departamento</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>05</th>
+      <td>8633</td>
+      <td>30.05</td>
+    </tr>
+    <tr>
+      <th>11</th>
+      <td>6141</td>
+      <td>21.37</td>
+    </tr>
+    <tr>
+      <th>76</th>
+      <td>2936</td>
+      <td>10.22</td>
+    </tr>
+    <tr>
+      <th>68</th>
+      <td>1910</td>
+      <td>6.65</td>
+    </tr>
+    <tr>
+      <th>25</th>
+      <td>1700</td>
+      <td>5.92</td>
+    </tr>
+    <tr>
+      <th>15</th>
+      <td>1653</td>
+      <td>5.75</td>
+    </tr>
+    <tr>
+      <th>20</th>
+      <td>1072</td>
+      <td>3.73</td>
+    </tr>
+    <tr>
+      <th>47</th>
+      <td>1016</td>
+      <td>3.54</td>
+    </tr>
+    <tr>
+      <th>08</th>
+      <td>839</td>
+      <td>2.92</td>
+    </tr>
+    <tr>
+      <th>44</th>
+      <td>780</td>
+      <td>2.71</td>
+    </tr>
+    <tr>
+      <th>50</th>
+      <td>495</td>
+      <td>1.72</td>
+    </tr>
+    <tr>
+      <th>19</th>
+      <td>295</td>
+      <td>1.03</td>
+    </tr>
+    <tr>
+      <th>13</th>
+      <td>270</td>
+      <td>0.94</td>
+    </tr>
+    <tr>
+      <th>17</th>
+      <td>208</td>
+      <td>0.72</td>
+    </tr>
+    <tr>
+      <th>23</th>
+      <td>188</td>
+      <td>0.65</td>
+    </tr>
+    <tr>
+      <th>66</th>
+      <td>172</td>
+      <td>0.60</td>
+    </tr>
+    <tr>
+      <th>54</th>
+      <td>123</td>
+      <td>0.43</td>
+    </tr>
+    <tr>
+      <th>73</th>
+      <td>105</td>
+      <td>0.37</td>
+    </tr>
+    <tr>
+      <th>41</th>
+      <td>52</td>
+      <td>0.18</td>
+    </tr>
+    <tr>
+      <th>81</th>
+      <td>50</td>
+      <td>0.17</td>
+    </tr>
+    <tr>
+      <th>63</th>
+      <td>38</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>52</th>
+      <td>22</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>85</th>
+      <td>22</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>27</th>
+      <td>12</td>
+      <td>0.04</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Nombre del Departamento:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Nombre del Departamento</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>ANTIOQUIA</th>
+      <td>8486</td>
+      <td>29.54</td>
+    </tr>
+    <tr>
+      <th>BOGOTÁ, D.C.</th>
+      <td>4285</td>
+      <td>14.91</td>
+    </tr>
+    <tr>
+      <th>VALLE DEL CAUCA</th>
+      <td>2868</td>
+      <td>9.98</td>
+    </tr>
+    <tr>
+      <th>SANTANDER</th>
+      <td>1880</td>
+      <td>6.54</td>
+    </tr>
+    <tr>
+      <th>BOGOTA, D.C.</th>
+      <td>1680</td>
+      <td>5.85</td>
+    </tr>
+    <tr>
+      <th>CUNDINAMARCA</th>
+      <td>1514</td>
+      <td>5.27</td>
+    </tr>
+    <tr>
+      <th>CESAR</th>
+      <td>1048</td>
+      <td>3.65</td>
+    </tr>
+    <tr>
+      <th>BOYACÁ</th>
+      <td>1030</td>
+      <td>3.58</td>
+    </tr>
+    <tr>
+      <th>MAGDALENA</th>
+      <td>986</td>
+      <td>3.43</td>
+    </tr>
+    <tr>
+      <th>LA GUAJIRA</th>
+      <td>764</td>
+      <td>2.66</td>
+    </tr>
+    <tr>
+      <th>ATLÁNTICO</th>
+      <td>654</td>
+      <td>2.28</td>
+    </tr>
+    <tr>
+      <th>BOYACA</th>
+      <td>564</td>
+      <td>1.96</td>
+    </tr>
+    <tr>
+      <th>META</th>
+      <td>488</td>
+      <td>1.70</td>
+    </tr>
+    <tr>
+      <th>CAUCA</th>
+      <td>290</td>
+      <td>1.01</td>
+    </tr>
+    <tr>
+      <th>BOLÍVAR</th>
+      <td>228</td>
+      <td>0.79</td>
+    </tr>
+    <tr>
+      <th>Cundinamarca</th>
+      <td>186</td>
+      <td>0.65</td>
+    </tr>
+    <tr>
+      <th>CALDAS</th>
+      <td>184</td>
+      <td>0.64</td>
+    </tr>
+    <tr>
+      <th>Bogotá, D.C.</th>
+      <td>176</td>
+      <td>0.61</td>
+    </tr>
+    <tr>
+      <th>ATLANTICO</th>
+      <td>168</td>
+      <td>0.58</td>
+    </tr>
+    <tr>
+      <th>RISARALDA</th>
+      <td>162</td>
+      <td>0.56</td>
+    </tr>
+    <tr>
+      <th>Antioquia</th>
+      <td>147</td>
+      <td>0.51</td>
+    </tr>
+    <tr>
+      <th>CÓRDOBA</th>
+      <td>126</td>
+      <td>0.44</td>
+    </tr>
+    <tr>
+      <th>NORTE DE SANTANDER</th>
+      <td>120</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>TOLIMA</th>
+      <td>104</td>
+      <td>0.36</td>
+    </tr>
+    <tr>
+      <th>Valle del Cauca</th>
+      <td>68</td>
+      <td>0.24</td>
+    </tr>
+    <tr>
+      <th>Boyacá</th>
+      <td>59</td>
+      <td>0.21</td>
+    </tr>
+    <tr>
+      <th>CORDOBA</th>
+      <td>56</td>
+      <td>0.19</td>
+    </tr>
+    <tr>
+      <th>HUILA</th>
+      <td>50</td>
+      <td>0.17</td>
+    </tr>
+    <tr>
+      <th>ARAUCA</th>
+      <td>50</td>
+      <td>0.17</td>
+    </tr>
+    <tr>
+      <th>Bolívar</th>
+      <td>42</td>
+      <td>0.15</td>
+    </tr>
+    <tr>
+      <th>Santander</th>
+      <td>30</td>
+      <td>0.10</td>
+    </tr>
+    <tr>
+      <th>QUINDÍO</th>
+      <td>30</td>
+      <td>0.10</td>
+    </tr>
+    <tr>
+      <th>Magdalena</th>
+      <td>30</td>
+      <td>0.10</td>
+    </tr>
+    <tr>
+      <th>Cesar</th>
+      <td>24</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>Caldas</th>
+      <td>24</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>NARIÑO</th>
+      <td>22</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>CASANARE</th>
+      <td>22</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>Atlántico</th>
+      <td>17</td>
+      <td>0.06</td>
+    </tr>
+    <tr>
+      <th>La Guajira</th>
+      <td>16</td>
+      <td>0.06</td>
+    </tr>
+    <tr>
+      <th>CHOCÓ</th>
+      <td>12</td>
+      <td>0.04</td>
+    </tr>
+    <tr>
+      <th>Risaralda</th>
+      <td>10</td>
+      <td>0.03</td>
+    </tr>
+    <tr>
+      <th>QUINDIO</th>
+      <td>8</td>
+      <td>0.03</td>
+    </tr>
+    <tr>
+      <th>Meta</th>
+      <td>7</td>
+      <td>0.02</td>
+    </tr>
+    <tr>
+      <th>Córdoba</th>
+      <td>6</td>
+      <td>0.02</td>
+    </tr>
+    <tr>
+      <th>Cauca</th>
+      <td>5</td>
+      <td>0.02</td>
+    </tr>
+    <tr>
+      <th>Norte de Santander</th>
+      <td>3</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>Huila</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>Tolima</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Código del Municipio:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Código del Municipio</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>11001</th>
+      <td>6145</td>
+      <td>21.39</td>
+    </tr>
+    <tr>
+      <th>05001</th>
+      <td>2773</td>
+      <td>9.65</td>
+    </tr>
+    <tr>
+      <th>76001</th>
+      <td>2064</td>
+      <td>7.18</td>
+    </tr>
+    <tr>
+      <th>68001</th>
+      <td>1326</td>
+      <td>4.62</td>
+    </tr>
+    <tr>
+      <th>05360</th>
+      <td>945</td>
+      <td>3.29</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>17665</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>17088</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>17442</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>17873</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>17524</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>187 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Nombre del Municipio:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Nombre del Municipio</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>BOGOTÁ, D.C.</th>
+      <td>4285</td>
+      <td>14.91</td>
+    </tr>
+    <tr>
+      <th>CALI</th>
+      <td>2056</td>
+      <td>7.16</td>
+    </tr>
+    <tr>
+      <th>MEDELLÍN</th>
+      <td>1860</td>
+      <td>6.47</td>
+    </tr>
+    <tr>
+      <th>BOGOTA, D.C.</th>
+      <td>1680</td>
+      <td>5.85</td>
+    </tr>
+    <tr>
+      <th>BUCARAMANGA</th>
+      <td>1306</td>
+      <td>4.55</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>Villamaria</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>Ibague</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>Fonseca</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>Hato Nuevo</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>Palestina</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>301 rows × 2 columns</p>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Tipo de Estación:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Tipo de Estación</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Fija</th>
+      <td>25773</td>
+      <td>89.70</td>
+    </tr>
+    <tr>
+      <th>Indicativa</th>
+      <td>2957</td>
+      <td>10.29</td>
+    </tr>
+    <tr>
+      <th>NaN</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+  </tbody>
+</table>
+</div></div><div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Resumen de Ubicacion:
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Conteo</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+    <tr>
+      <th>Ubicacion</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>POINT (-74.161333 4.62505)</th>
+      <td>528</td>
+      <td>1.84</td>
+    </tr>
+    <tr>
+      <th>POINT (-74.083967 4.658467)</th>
+      <td>526</td>
+      <td>1.83</td>
+    </tr>
+    <tr>
+      <th>POINT (-74.082483 4.6907)</th>
+      <td>481</td>
+      <td>1.67</td>
+    </tr>
+    <tr>
+      <th>POINT (-74.148583 4.595617)</th>
+      <td>474</td>
+      <td>1.65</td>
+    </tr>
+    <tr>
+      <th>POINT (-74.117483 4.631767)</th>
+      <td>458</td>
+      <td>1.59</td>
+    </tr>
+    <tr>
+      <th>...</th>
+      <td>...</td>
+      <td>...</td>
+    </tr>
+    <tr>
+      <th>POINT (-75.2414 4.441631)</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>POINT (-75.598796 5.475471)</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>POINT (-74.78729 6.55428)</th>
+      <td>2</td>
+      <td>0.01</td>
+    </tr>
+    <tr>
+      <th>POINT (-75.625622 5.017992)</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+    <tr>
+      <th>POINT (-75.511753 5.045647)</th>
+      <td>1</td>
+      <td>0.00</td>
+    </tr>
+  </tbody>
+</table>
+<p>606 rows × 2 columns</p>
+</div></div></div>
+</div>
+</section>
+<section id="valores-faltantes">
+<h2><strong>3. Valores Faltantes:</strong><a class="headerlink" href="#valores-faltantes" title="Link to this heading">#</a></h2>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">heatmap</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">isnull</span><span class="p">(),</span> <span class="n">cbar</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">yticklabels</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;Greens&#39;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Mapa de calor de valores faltantes&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/b79186d5632b584525bc2b89ab7ff51c85bc8f4561f4e4d261e7d94b5c43b30f.png" src="_images/b79186d5632b584525bc2b89ab7ff51c85bc8f4561f4e4d261e7d94b5c43b30f.png" />
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">faltantes</span><span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">porcentaje</span> <span class="o">=</span> <span class="p">(</span><span class="n">faltantes</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span> <span class="o">*</span> <span class="mi">100</span>
+
+<span class="n">tabla_faltantes</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s1">&#39;Valores faltantes&#39;</span><span class="p">:</span> <span class="n">faltantes</span><span class="p">,</span>
+    <span class="s1">&#39;Porcentaje (%)&#39;</span><span class="p">:</span> <span class="n">porcentaje</span>
+<span class="p">})</span>
+
+<span class="c1"># Mostrar solo columnas con NA</span>
+<span class="n">tabla_faltantes</span> <span class="o">=</span> <span class="n">tabla_faltantes</span><span class="p">[</span><span class="n">tabla_faltantes</span><span class="p">[</span><span class="s1">&#39;Valores faltantes&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">]</span>
+<span class="n">tabla_faltantes</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s1">&#39;Porcentaje (%)&#39;</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Valores faltantes</th>
+      <th>Porcentaje (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Representatividad Temporal</th>
+      <td>148</td>
+      <td>0.515105</td>
+    </tr>
+    <tr>
+      <th>Tipo de Estación</th>
+      <td>2</td>
+      <td>0.006961</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p>Al ser porcentajes &lt;5% no es necesario brindarles tratamiento, ademas que para nuestro análisis no son necesarias.</p>
+</section>
+<section id="mapas">
+<h2><strong>4. Mapas:</strong><a class="headerlink" href="#mapas" title="Link to this heading">#</a></h2>
+<section id="variable-pm10">
+<h3><strong>4.1. Variable PM10:</strong><a class="headerlink" href="#variable-pm10" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># 1. Filtrar solo PM10</span>
+<span class="n">df_pm10</span> <span class="o">=</span> <span class="n">df</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s2">&quot;Variable&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;PM10&quot;</span><span class="p">)]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="c1"># 2. Asegurar que código de dpto tenga 2 dígitos</span>
+<span class="n">df_pm10</span><span class="p">[</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_pm10</span><span class="p">[</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+
+<span class="c1"># 3. Calcular promedio de PM10 por dpto</span>
+<span class="n">df_dpto</span> <span class="o">=</span> <span class="n">df_pm10</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">({</span>
+    <span class="s2">&quot;Promedio&quot;</span><span class="p">:</span> <span class="s2">&quot;mean&quot;</span>
+<span class="p">})</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+
+<span class="c1"># 4. Normalizar códigos en shapefile</span>
+<span class="n">gdf_DPTO</span><span class="p">[</span><span class="s2">&quot;dpto_ccdgo&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">gdf_DPTO</span><span class="p">[</span><span class="s2">&quot;DPTO_CCDGO&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+
+<span class="c1"># 5. Merge (left join → conserva todos los deptos)</span>
+<span class="n">mapa</span> <span class="o">=</span> <span class="n">gdf_DPTO</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+    <span class="n">df_dpto</span><span class="p">,</span> 
+    <span class="n">left_on</span><span class="o">=</span><span class="s2">&quot;dpto_ccdgo&quot;</span><span class="p">,</span> 
+    <span class="n">right_on</span><span class="o">=</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">,</span> 
+    <span class="n">how</span><span class="o">=</span><span class="s2">&quot;left&quot;</span>
+<span class="p">)</span>
+
+<span class="c1"># 6. Graficar coroplético</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>
+<span class="n">mapa</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">column</span><span class="o">=</span><span class="s2">&quot;Promedio&quot;</span><span class="p">,</span>
+    <span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;viridis&quot;</span><span class="p">,</span>
+    <span class="n">scheme</span><span class="o">=</span><span class="s2">&quot;Quantiles&quot;</span><span class="p">,</span>
+    <span class="n">k</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span>
+    <span class="n">legend</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="s2">&quot;black&quot;</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span>
+    <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span>
+    <span class="n">missing_kwds</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;lightgrey&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;edgecolor&quot;</span><span class="p">:</span> <span class="s2">&quot;red&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;hatch&quot;</span><span class="p">:</span> <span class="s2">&quot;///&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;label&quot;</span><span class="p">:</span> <span class="s2">&quot;Sin datos&quot;</span>
+    <span class="p">},</span>
+    <span class="n">legend_kwds</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">&quot;loc&quot;</span><span class="p">:</span> <span class="s2">&quot;lower left&quot;</span><span class="p">,</span>   <span class="c1"># ubicación</span>
+        <span class="s2">&quot;fontsize&quot;</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span>
+        <span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;PM10 (µg/m³)&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;title_fontsize&quot;</span><span class="p">:</span> <span class="mi">16</span> 
+    <span class="p">}</span>
+<span class="p">)</span>
+
+<span class="c1"># Nombres de deptos</span>
+<span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">mapa</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;geometry&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">is_empty</span><span class="p">:</span>
+        <span class="k">continue</span>
+    <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;geometry&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">centroid</span><span class="o">.</span><span class="n">x</span><span class="p">,</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;geometry&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">centroid</span><span class="o">.</span><span class="n">y</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span>
+        <span class="n">text</span><span class="o">=</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;DPTO_CNMBR&quot;</span><span class="p">],</span>
+        <span class="n">xy</span><span class="o">=</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">),</span>
+        <span class="n">ha</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mi">7</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="s2">&quot;black&quot;</span>
+    <span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Promedio anual de PM10 por departamento en Colombia&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s2">&quot;off&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/cc8d97cb45a9db7c8b6dcb4e18f975221b9dbd49453ce51d56c3bf73ff0acc1a.png" src="_images/cc8d97cb45a9db7c8b6dcb4e18f975221b9dbd49453ce51d56c3bf73ff0acc1a.png" />
+</div>
+</div>
+<section id="que-es-el-pm10">
+<h4><strong>4.1.1. ¿Que es el PM10?</strong><a class="headerlink" href="#que-es-el-pm10" title="Link to this heading">#</a></h4>
+<p>El PM10 corresponde a partículas muy pequeñas en suspensión en el aire, con un diámetro menor a 10 micrómetros. Debido a su tamaño, pueden ingresar al sistema respiratorio y acumularse en los pulmones, afectando la salud. Su presencia está asociada a fuentes como el tráfico vehicular, la industria, la minería y la quema de biomasa.</p>
+</section>
+<section id="interpretacion-mapa">
+<h4><strong>4.1.2. Interpretación Mapa:</strong><a class="headerlink" href="#interpretacion-mapa" title="Link to this heading">#</a></h4>
+<p><strong>Zonas con mayor contaminación (41.81 - 52.81 µg/m³):</strong></p>
+<p>Se destacan los departamentos de <em>Arauca, Cauca, Bolívar, Bogotá D.C. y Norte de Santander</em>.<br />
+Estos valores representan una alerta, ya que según la <em>Resolución 610 de 2010 del Ministerio de Ambiente, Vivienda y Desarrollo Territorial</em>, la concentración promedio anual de PM10 debe estar por debajo de <strong>50 µg/m³</strong>. Además, exceden aún más lo establecido por la <strong>OMS</strong>, que recomienda un límite de solo <strong>15 µg/m³</strong>.</p>
+<p>Las altas concentraciones observadas pueden estar asociadas a factores como:</p>
+<ul class="simple">
+<li><p>Quema de biomasa y actividades agrícolas.</p></li>
+<li><p>Tránsito de carga pesada y carreteras.</p></li>
+<li><p>Actividad minera e industrial.</p></li>
+</ul>
+<hr class="docutils" />
+<p><strong>Zonas con contaminación intermedia (35 – 41 µg/m³):</strong></p>
+<p>Se observan en departamentos como <em>Santander, Atlántico y Antioquia</em>. Presentan concentraciones moderadas pero preocupantes, donde factores como la <strong>urbanización acelerada</strong> y la <strong>actividad industrial</strong> pueden estar contribuyendo al deterioro de la calidad del aire.</p>
+<hr class="docutils" />
+<p><strong>Zonas con menor contaminación (18 – 28 µg/m³):</strong></p>
+<p>Se identifican principalmente en <em>Nariño, Valle del Cauca, Tolima y Quindío</em>. Aunque se ubican por debajo de los máximos permitidos en la normativa nacional, <strong>siguen superando la recomendación de la OMS (15 µg/m³)</strong>, lo que refleja que incluso en regiones menos industrializadas la calidad del aire no es óptima.</p>
+</section>
+</section>
+<section id="variable-pm2-5">
+<h3><strong>4.2. Variable PM2.5:</strong><a class="headerlink" href="#variable-pm2-5" title="Link to this heading">#</a></h3>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">df_PM25</span><span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">&quot;Variable&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;PM2.5&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+<span class="n">df_PM25</span><span class="p">[</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df_PM25</span><span class="p">[</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+
+<span class="n">df_dpto</span> <span class="o">=</span> <span class="n">df_PM25</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">({</span>
+    <span class="s2">&quot;Promedio&quot;</span><span class="p">:</span> <span class="s2">&quot;mean&quot;</span>
+<span class="p">})</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+
+
+<span class="n">gdf_DPTO</span><span class="p">[</span><span class="s2">&quot;dpto_ccdgo&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">gdf_DPTO</span><span class="p">[</span><span class="s2">&quot;DPTO_CCDGO&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">zfill</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+
+
+<span class="n">mapa</span> <span class="o">=</span> <span class="n">gdf_DPTO</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span>
+    <span class="n">df_dpto</span><span class="p">,</span> 
+    <span class="n">left_on</span><span class="o">=</span><span class="s2">&quot;dpto_ccdgo&quot;</span><span class="p">,</span> 
+    <span class="n">right_on</span><span class="o">=</span><span class="s2">&quot;Código del Departamento&quot;</span><span class="p">,</span> 
+    <span class="n">how</span><span class="o">=</span><span class="s2">&quot;left&quot;</span>
+<span class="p">)</span>
+
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">12</span><span class="p">))</span>
+<span class="n">mapa</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">column</span><span class="o">=</span><span class="s2">&quot;Promedio&quot;</span><span class="p">,</span>
+    <span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;viridis&quot;</span><span class="p">,</span>
+    <span class="n">scheme</span><span class="o">=</span><span class="s2">&quot;Quantiles&quot;</span><span class="p">,</span>
+    <span class="n">k</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span>
+    <span class="n">legend</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">edgecolor</span><span class="o">=</span><span class="s2">&quot;black&quot;</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span>
+    <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span>
+    <span class="n">missing_kwds</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">&quot;color&quot;</span><span class="p">:</span> <span class="s2">&quot;lightgrey&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;edgecolor&quot;</span><span class="p">:</span> <span class="s2">&quot;red&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;hatch&quot;</span><span class="p">:</span> <span class="s2">&quot;///&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;label&quot;</span><span class="p">:</span> <span class="s2">&quot;Sin datos&quot;</span>
+    <span class="p">},</span>
+    <span class="n">legend_kwds</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">&quot;loc&quot;</span><span class="p">:</span> <span class="s2">&quot;lower left&quot;</span><span class="p">,</span>  
+        <span class="s2">&quot;fontsize&quot;</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span>
+        <span class="s2">&quot;title&quot;</span><span class="p">:</span> <span class="s2">&quot;PM2.5 (µg/m³)&quot;</span><span class="p">,</span>
+        <span class="s2">&quot;title_fontsize&quot;</span><span class="p">:</span> <span class="mi">16</span> 
+    <span class="p">}</span>
+<span class="p">)</span>
+
+
+<span class="k">for</span> <span class="n">idx</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">mapa</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;geometry&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">is_empty</span><span class="p">:</span>
+        <span class="k">continue</span>
+    <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;geometry&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">centroid</span><span class="o">.</span><span class="n">x</span><span class="p">,</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;geometry&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">centroid</span><span class="o">.</span><span class="n">y</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span>
+        <span class="n">text</span><span class="o">=</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;DPTO_CNMBR&quot;</span><span class="p">],</span>
+        <span class="n">xy</span><span class="o">=</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">),</span>
+        <span class="n">ha</span><span class="o">=</span><span class="s2">&quot;center&quot;</span><span class="p">,</span>
+        <span class="n">fontsize</span><span class="o">=</span><span class="mi">7</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="s2">&quot;black&quot;</span>
+    <span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Promedio anual de PM2.5 por departamento en Colombia&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s2">&quot;off&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="_images/0fbb453f5d40bf10ae5a9245dde0d6caa8be0d260794b41dd676d96e0ea900bd.png" src="_images/0fbb453f5d40bf10ae5a9245dde0d6caa8be0d260794b41dd676d96e0ea900bd.png" />
+</div>
+</div>
+<section id="que-es-el-pm2-5">
+<h4><strong>4.2.1. ¿Que es el PM2.5?</strong><a class="headerlink" href="#que-es-el-pm2-5" title="Link to this heading">#</a></h4>
+<p>El <strong>PM2.5</strong> corresponde a partículas en suspensión con un diámetro menor o igual a 2.5 micrómetros, mucho más finas que el PM10 y hasta 30 veces más delgadas que un cabello humano. Debido a su tamaño microscópico, pueden penetrar profundamente en los pulmones y llegar al torrente sanguíneo, lo que las hace altamente peligrosas para la salud. Se generan principalmente por la quema de combustibles fósiles, incendios forestales, procesos industriales y mineros. Sus efectos se relacionan con enfermedades respiratorias y cardiovasculares, cáncer de pulmón y un aumento en la mortalidad prematura. Por ello, organismos como la <strong>OMS</strong> han establecido límites muy estrictos (5 µg/m³ anuales), muy por debajo de los valores normativos en Colombia (25 µg/m³), lo que evidencia la importancia de monitorear este contaminante y reducir su presencia en el aire.</p>
+</section>
+<section id="interpretacion-del-mapa">
+<h4><strong>4.2.2. Interpretación del Mapa:</strong><a class="headerlink" href="#interpretacion-del-mapa" title="Link to this heading">#</a></h4>
+<p><strong>Zonas con mayor contaminación (19.42 – 40.60 µg/m³, amarillo):</strong></p>
+<p>Se destacan departamentos como <em>Arauca, Casanare, Choco y Norte de Santander</em>. Estos valores resultan especialmente críticos, ya que superan ampliamente la recomendación de la <strong>OMS (5 µg/m³)</strong> e incluso exceden en algunos casos el <strong>límite nacional de Colombia (25 µg/m³)</strong>. Factores como la <strong>alta densidad poblacional</strong>, el <strong>tráfico vehicular</strong>, la <strong>actividad industrial</strong>, la <strong>minería</strong> y la <strong>quema de combustibles</strong> pueden estar incidiendo en estas concentraciones.</p>
+<hr class="docutils" />
+<p><strong>Zonas con contaminación intermedia (16.59 – 19.42 µg/m³, verde):</strong></p>
+<p>Se observan en departamentos como <em>Santander, Boyacá, Antioquia y Tolima</em>. Aunque no sobrepasan el límite nacional, presentan valores que <strong>triplican la recomendación de la OMS</strong>, lo que representa un <strong>riesgo considerable para la salud pública</strong> en estas regiones.</p>
+<hr class="docutils" />
+<p><strong>Zonas con menor contaminación (7.93 – 12.71 µg/m³, morado oscuro):</strong></p>
+<p>Se ubican principalmente en <em>Nariño, Cauca, Valle del Cauca y Córdoba</em>, entre otros. Aunque muestran condiciones relativamente más favorables, siguen <strong>superando el umbral recomendado por la OMS (5 µg/m³)</strong>, lo que evidencia que <strong>ninguna región del país está completamente libre de riesgo</strong>.</p>
+</section>
+</section>
+</section>
+<section id="conclusiones">
+<h2><strong>5. Conclusiones:</strong><a class="headerlink" href="#conclusiones" title="Link to this heading">#</a></h2>
+<p>El análisis de PM10 y PM2.5 en Colombia refleja que, aunque ambos contaminantes presentan variaciones regionales, ningún territorio del país se encuentra dentro de los niveles seguros definidos por la OMS. En el caso del PM10, la problemática se concentra en departamentos como Arauca, Cauca, Bolívar, Bogotá D.C. y Norte de Santander, donde la actividad minera, industrial y el transporte pesado juegan un rol clave. Por su parte, el PM2.5, al ser un contaminante más fino y dañino para la salud, muestra niveles críticos en Arauca, Casanare, Chocó y Norte de Santander, asociados a factores similares pero con un impacto más grave al penetrar profundamente en el sistema respiratorio.</p>
+<p>Si bien algunos departamentos registran valores relativamente menores, tanto en PM10 como en PM2.5, todos superan los límites de referencia de la OMS, lo que evidencia un riesgo generalizado para la salud pública. Además, la falta de datos en la Orinoquía y Amazonía plantea un vacío de información que podría estar ocultando realidades aún más críticas. En suma, la comparación revela que el problema de la calidad del aire en Colombia es estructural y persistente, con variaciones según la fuente de contaminación, pero con un denominador común: la urgente necesidad de políticas más estrictas y sistemas de monitoreo más amplios y equitativos en todo el territorio.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#importar-librerias-datos-y-shapefiles"><strong>1. Importar Librerias, Datos y Shapefiles:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#funciones"><strong>1.1. Funciones:</strong></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#observacion-de-los-datos"><strong>2. Observación de los Datos:</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#valores-faltantes"><strong>3. Valores Faltantes:</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mapas"><strong>4. Mapas:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-pm10"><strong>4.1. Variable PM10:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#que-es-el-pm10"><strong>4.1.1. ¿Que es el PM10?</strong></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-mapa"><strong>4.1.2. Interpretación Mapa:</strong></a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variable-pm2-5"><strong>4.2. Variable PM2.5:</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#que-es-el-pm2-5"><strong>4.2.1. ¿Que es el PM2.5?</strong></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretacion-del-mapa"><strong>4.2.2. Interpretación del Mapa:</strong></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#conclusiones"><strong>5. Conclusiones:</strong></a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Guirlessa De la Hoz
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
